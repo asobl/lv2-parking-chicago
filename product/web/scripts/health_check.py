@@ -18,7 +18,7 @@ import re
 import sys
 import urllib.request
 import urllib.error
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 try:
     import requests as _requests
@@ -334,6 +334,40 @@ def check_affiliate_ids():
     }
 
 
+def check_digest_sends():
+    """
+    Digest guardrail audit. Looks at the last 35 days of Resend broadcasts.
+    FAIL if any day had more than one digest sent to the subscriber list
+    (on 2026-09-21 a subscriber received ten). WARN if unsent drafts are
+    piling up, which means sends are failing.
+    """
+    if not RESEND_API_KEY or not RESEND_AUDIENCE_ID:
+        return {'status': 'warn', 'detail': 'Resend key or audience id not set -- cannot audit digest sends', 'value': None}
+    status, body = http_get('https://api.resend.com/broadcasts', params={'limit': 100},
+                            headers={'Authorization': f'Bearer {RESEND_API_KEY}'})
+    if status != 200:
+        return {'status': 'warn', 'detail': f'Could not list broadcasts (HTTP {status})', 'value': status}
+    cutoff = (datetime.utcnow() - timedelta(days=35)).strftime('%Y-%m-%d')
+    sent_by_day, drafts = {}, 0
+    for b in json.loads(body).get('data', []):
+        if RESEND_AUDIENCE_ID not in (b.get('audience_id'), b.get('segment_id')):
+            continue
+        day = str(b.get('sent_at') or b.get('created_at'))[:10]
+        if day < cutoff:
+            continue
+        if b.get('status') == 'draft':
+            drafts += 1
+        else:
+            sent_by_day[day] = sent_by_day.get(day, 0) + 1
+    repeats = {d: n for d, n in sent_by_day.items() if n > 1}
+    if repeats:
+        worst = max(repeats, key=repeats.get)
+        return {'status': 'fail', 'detail': f'Digest sent more than once in a day: {repeats[worst]} sends on {worst}. Subscribers got duplicates.', 'value': repeats[worst]}
+    if drafts:
+        return {'status': 'warn', 'detail': f'{drafts} unsent draft broadcasts in the last 35 days -- digest sends are failing', 'value': drafts}
+    return {'status': 'ok', 'detail': f'{len(sent_by_day)} digest(s) in the last 35 days, never more than one per day, no stuck drafts', 'value': len(sent_by_day)}
+
+
 def check_env_vars():
     missing = []
     if not RESEND_API_KEY:     missing.append('RESEND_API_KEY')
@@ -398,6 +432,7 @@ def run_all_checks():
         run_check('Affiliate IDs in app.js',      check_affiliate_ids),
         run_check('Environment variables',        check_env_vars),
         run_check('Resend subscriber count',      check_resend_subscribers),
+        run_check('Digest sent once per week',    check_digest_sends),
     ]
 
 

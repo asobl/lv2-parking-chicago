@@ -71,11 +71,18 @@ jobs:
           RESEND_AUDIENCE_ID: ${{ secrets.RESEND_AUDIENCE_ID }}
           NOTIFY_EMAIL:       ${{ secrets.NOTIFY_EMAIL }}
         run: |
-          if [ "$(date +%u)" = "1" ]; then
-            echo "Monday -- sending digest"
+          # Guardrail 1 of 3: only the morning runs may send. Runner time is UTC.
+          # Hours 11-18 UTC cover the 6:07 AM CT run and its 6:32 backup, even
+          # when GitHub starts them late. The other eight Monday runs never
+          # reach the send script. (Guardrails 2 and 3 live in send_digest.py:
+          # the committed marker file, and a check against Resend itself.)
+          DOW=$(date -u +%u)
+          HOUR=$(date -u +%-H)
+          if [ "$DOW" = "1" ] && [ "$HOUR" -ge 11 ] && [ "$HOUR" -le 18 ]; then
+            echo "Monday morning window -- running digest"
             python scripts/send_digest.py
           else
-            echo "Not Monday (day $(date +%u)) -- skipping digest"
+            echo "Outside the Monday digest window (day $DOW, hour $HOUR UTC) -- skipping digest"
           fi
 
       - name: Check traffic + FlexOffers alert
