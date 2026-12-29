@@ -120,7 +120,16 @@ jobs:
         run: |
           git config user.name  "lv2park-bot"
           git config user.email "bot@lv2park.com"
-          git add product/web/data/today.json product/web/data/week.json product/web/data/health.json product/web/data/last_digest_sent.txt product/web/data/last_traffic_sent.txt product/web/game-recaps/ product/web/sitemap.xml product/web/index.html || true
+          # Stage each path on its own, and only if it exists. A single missing
+          # path makes `git add a b c` fail and stage NOTHING, which froze the
+          # site on 2026-07-27 data for five months while every run showed green.
+          for p in product/web/data/today.json product/web/data/week.json product/web/data/health.json product/web/data/last_digest_sent.txt product/web/data/last_traffic_sent.txt product/web/game-recaps/ product/web/sitemap.xml product/web/index.html; do
+            if [ -e "$p" ]; then
+              git add "$p"
+            else
+              echo "skip (not present): $p"
+            fi
+          done
           if git diff --staged --quiet; then
             echo "pages_changed=false" >> $GITHUB_OUTPUT
           else
