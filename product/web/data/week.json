@@ -1,1437 +1,7 @@
 {
-  "updated": "2026-07-27T21:41:54.965556+00:00",
+  "updated": "2026-12-29T05:26:53.886757+00:00",
   "source": "mlb",
   "days": [
-    {
-      "date": "2026-07-27",
-      "dayLabel": "Mon Jul 27",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-07-28",
-      "dayLabel": "Tue Jul 28",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-07-29",
-      "dayLabel": "Wed Jul 29",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-07-30",
-      "dayLabel": "Thu Jul 30",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-07-31",
-      "dayLabel": "Fri Jul 31",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "New York Yankees vs. Cubs",
-          "time": "1:20 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-01",
-      "dayLabel": "Sat Aug 1",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "New York Yankees vs. Cubs",
-          "time": "6:15 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-02",
-      "dayLabel": "Sun Aug 2",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "New York Yankees vs. Cubs",
-          "time": "1:20 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-03",
-      "dayLabel": "Mon Aug 3",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Los Angeles Dodgers vs. Cubs",
-          "time": "7:05 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-04",
-      "dayLabel": "Tue Aug 4",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Los Angeles Dodgers vs. Cubs",
-          "time": "7:05 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-05",
-      "dayLabel": "Wed Aug 5",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Los Angeles Dodgers vs. Cubs",
-          "time": "1:20 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-06",
-      "dayLabel": "Thu Aug 6",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Toronto Blue Jays vs. Cubs",
-          "time": "1:20 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-07",
-      "dayLabel": "Fri Aug 7",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-08",
-      "dayLabel": "Sat Aug 8",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-09",
-      "dayLabel": "Sun Aug 9",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-10",
-      "dayLabel": "Mon Aug 10",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-11",
-      "dayLabel": "Tue Aug 11",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-12",
-      "dayLabel": "Wed Aug 12",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-13",
-      "dayLabel": "Thu Aug 13",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-14",
-      "dayLabel": "Fri Aug 14",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "St. Louis Cardinals vs. Cubs",
-          "time": "1:20 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-15",
-      "dayLabel": "Sat Aug 15",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "St. Louis Cardinals vs. Cubs",
-          "time": "1:20 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-16",
-      "dayLabel": "Sun Aug 16",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "St. Louis Cardinals vs. Cubs",
-          "time": "2:10 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-17",
-      "dayLabel": "Mon Aug 17",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Chicago White Sox vs. Cubs",
-          "time": "7:05 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-18",
-      "dayLabel": "Tue Aug 18",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Chicago White Sox vs. Cubs",
-          "time": "7:05 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-19",
-      "dayLabel": "Wed Aug 19",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Chicago White Sox vs. Cubs",
-          "time": "1:20 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-20",
-      "dayLabel": "Thu Aug 20",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-21",
-      "dayLabel": "Fri Aug 21",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-22",
-      "dayLabel": "Sat Aug 22",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-23",
-      "dayLabel": "Sun Aug 23",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Golf Day with First Tee Greater Chicago (Gallagher Way)",
-          "time": "10:00 AM",
-          "type": "other"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-24",
-      "dayLabel": "Mon Aug 24",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-25",
-      "dayLabel": "Tue Aug 25",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-26",
-      "dayLabel": "Wed Aug 26",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-27",
-      "dayLabel": "Thu Aug 27",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-08-28",
-      "dayLabel": "Fri Aug 28",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Cincinnati Reds vs. Cubs",
-          "time": "1:20 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-29",
-      "dayLabel": "Sat Aug 29",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Cincinnati Reds vs. Cubs",
-          "time": "1:20 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-30",
-      "dayLabel": "Sun Aug 30",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Cincinnati Reds vs. Cubs",
-          "time": "2:10 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-08-31",
-      "dayLabel": "Mon Aug 31",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Milwaukee Brewers vs. Cubs",
-          "time": "6:40 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-01",
-      "dayLabel": "Tue Sep 1",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Milwaukee Brewers vs. Cubs",
-          "time": "6:40 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-02",
-      "dayLabel": "Wed Sep 2",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Milwaukee Brewers vs. Cubs",
-          "time": "6:40 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-03",
-      "dayLabel": "Thu Sep 3",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Milwaukee Brewers vs. Cubs",
-          "time": "6:15 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-04",
-      "dayLabel": "Fri Sep 4",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-05",
-      "dayLabel": "Sat Sep 5",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-06",
-      "dayLabel": "Sun Sep 6",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "BIG 10 X SEC Volleyball Challenge",
-          "time": "6:00 PM",
-          "type": "concert"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-07",
-      "dayLabel": "Mon Sep 7",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-08",
-      "dayLabel": "Tue Sep 8",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-09",
-      "dayLabel": "Wed Sep 9",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-10",
-      "dayLabel": "Thu Sep 10",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-11",
-      "dayLabel": "Fri Sep 11",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Pittsburgh Pirates vs. Cubs",
-          "time": "1:20 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-12",
-      "dayLabel": "Sat Sep 12",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Pittsburgh Pirates vs. Cubs",
-          "time": "1:20 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-13",
-      "dayLabel": "Sun Sep 13",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Pittsburgh Pirates vs. Cubs",
-          "time": "1:20 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-14",
-      "dayLabel": "Mon Sep 14",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Atlanta Braves vs. Cubs",
-          "time": "6:40 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-15",
-      "dayLabel": "Tue Sep 15",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Atlanta Braves vs. Cubs",
-          "time": "6:40 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-16",
-      "dayLabel": "Wed Sep 16",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Atlanta Braves vs. Cubs",
-          "time": "6:40 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-17",
-      "dayLabel": "Thu Sep 17",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-18",
-      "dayLabel": "Fri Sep 18",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-19",
-      "dayLabel": "Sat Sep 19",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-20",
-      "dayLabel": "Sun Sep 20",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-21",
-      "dayLabel": "Mon Sep 21",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-22",
-      "dayLabel": "Tue Sep 22",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Miami Marlins vs. Cubs",
-          "time": "6:40 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-23",
-      "dayLabel": "Wed Sep 23",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Miami Marlins vs. Cubs",
-          "time": "6:40 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-24",
-      "dayLabel": "Thu Sep 24",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "Miami Marlins vs. Cubs",
-          "time": "1:20 PM",
-          "type": "game"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-25",
-      "dayLabel": "Fri Sep 25",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-26",
-      "dayLabel": "Sat Sep 26",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "WingOut Chicago (Gallagher Way)",
-          "time": "TBD",
-          "type": "other"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-27",
-      "dayLabel": "Sun Sep 27",
-      "hasEvent": true,
-      "lv2Active": true,
-      "note": null,
-      "events": [
-        {
-          "name": "WingOut Chicago (Gallagher Way)",
-          "time": "TBD",
-          "type": "other"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-28",
-      "dayLabel": "Mon Sep 28",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-29",
-      "dayLabel": "Tue Sep 29",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-09-30",
-      "dayLabel": "Wed Sep 30",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-01",
-      "dayLabel": "Thu Oct 1",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-02",
-      "dayLabel": "Fri Oct 2",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-03",
-      "dayLabel": "Sat Oct 3",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-04",
-      "dayLabel": "Sun Oct 4",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-05",
-      "dayLabel": "Mon Oct 5",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-06",
-      "dayLabel": "Tue Oct 6",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-07",
-      "dayLabel": "Wed Oct 7",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-08",
-      "dayLabel": "Thu Oct 8",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-09",
-      "dayLabel": "Fri Oct 9",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-10",
-      "dayLabel": "Sat Oct 10",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-11",
-      "dayLabel": "Sun Oct 11",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-12",
-      "dayLabel": "Mon Oct 12",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-13",
-      "dayLabel": "Tue Oct 13",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-14",
-      "dayLabel": "Wed Oct 14",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-15",
-      "dayLabel": "Thu Oct 15",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-16",
-      "dayLabel": "Fri Oct 16",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-17",
-      "dayLabel": "Sat Oct 17",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-18",
-      "dayLabel": "Sun Oct 18",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-19",
-      "dayLabel": "Mon Oct 19",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-20",
-      "dayLabel": "Tue Oct 20",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-21",
-      "dayLabel": "Wed Oct 21",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-22",
-      "dayLabel": "Thu Oct 22",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-23",
-      "dayLabel": "Fri Oct 23",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-24",
-      "dayLabel": "Sat Oct 24",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-25",
-      "dayLabel": "Sun Oct 25",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-26",
-      "dayLabel": "Mon Oct 26",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-27",
-      "dayLabel": "Tue Oct 27",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-28",
-      "dayLabel": "Wed Oct 28",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-29",
-      "dayLabel": "Thu Oct 29",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-30",
-      "dayLabel": "Fri Oct 30",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-10-31",
-      "dayLabel": "Sat Oct 31",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-01",
-      "dayLabel": "Sun Nov 1",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-02",
-      "dayLabel": "Mon Nov 2",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-03",
-      "dayLabel": "Tue Nov 3",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-04",
-      "dayLabel": "Wed Nov 4",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-05",
-      "dayLabel": "Thu Nov 5",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-06",
-      "dayLabel": "Fri Nov 6",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-07",
-      "dayLabel": "Sat Nov 7",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-08",
-      "dayLabel": "Sun Nov 8",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-09",
-      "dayLabel": "Mon Nov 9",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-10",
-      "dayLabel": "Tue Nov 10",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-11",
-      "dayLabel": "Wed Nov 11",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-12",
-      "dayLabel": "Thu Nov 12",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-13",
-      "dayLabel": "Fri Nov 13",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-14",
-      "dayLabel": "Sat Nov 14",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-15",
-      "dayLabel": "Sun Nov 15",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-16",
-      "dayLabel": "Mon Nov 16",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-17",
-      "dayLabel": "Tue Nov 17",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-18",
-      "dayLabel": "Wed Nov 18",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-19",
-      "dayLabel": "Thu Nov 19",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-20",
-      "dayLabel": "Fri Nov 20",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-21",
-      "dayLabel": "Sat Nov 21",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-22",
-      "dayLabel": "Sun Nov 22",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-23",
-      "dayLabel": "Mon Nov 23",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-24",
-      "dayLabel": "Tue Nov 24",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-25",
-      "dayLabel": "Wed Nov 25",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-26",
-      "dayLabel": "Thu Nov 26",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-27",
-      "dayLabel": "Fri Nov 27",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-28",
-      "dayLabel": "Sat Nov 28",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-29",
-      "dayLabel": "Sun Nov 29",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-11-30",
-      "dayLabel": "Mon Nov 30",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-01",
-      "dayLabel": "Tue Dec 1",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-02",
-      "dayLabel": "Wed Dec 2",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-03",
-      "dayLabel": "Thu Dec 3",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-04",
-      "dayLabel": "Fri Dec 4",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-05",
-      "dayLabel": "Sat Dec 5",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-06",
-      "dayLabel": "Sun Dec 6",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-07",
-      "dayLabel": "Mon Dec 7",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-08",
-      "dayLabel": "Tue Dec 8",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-09",
-      "dayLabel": "Wed Dec 9",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-10",
-      "dayLabel": "Thu Dec 10",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-11",
-      "dayLabel": "Fri Dec 11",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-12",
-      "dayLabel": "Sat Dec 12",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-13",
-      "dayLabel": "Sun Dec 13",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-14",
-      "dayLabel": "Mon Dec 14",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-15",
-      "dayLabel": "Tue Dec 15",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-16",
-      "dayLabel": "Wed Dec 16",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-17",
-      "dayLabel": "Thu Dec 17",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-18",
-      "dayLabel": "Fri Dec 18",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-19",
-      "dayLabel": "Sat Dec 19",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-20",
-      "dayLabel": "Sun Dec 20",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-21",
-      "dayLabel": "Mon Dec 21",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-22",
-      "dayLabel": "Tue Dec 22",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-23",
-      "dayLabel": "Wed Dec 23",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-24",
-      "dayLabel": "Thu Dec 24",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-25",
-      "dayLabel": "Fri Dec 25",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-26",
-      "dayLabel": "Sat Dec 26",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-27",
-      "dayLabel": "Sun Dec 27",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
     {
       "date": "2026-12-28",
       "dayLabel": "Mon Dec 28",
@@ -1635,6 +205,1478 @@
     {
       "date": "2027-01-22",
       "dayLabel": "Fri Jan 22",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-01-23",
+      "dayLabel": "Sat Jan 23",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-01-24",
+      "dayLabel": "Sun Jan 24",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-01-25",
+      "dayLabel": "Mon Jan 25",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-01-26",
+      "dayLabel": "Tue Jan 26",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-01-27",
+      "dayLabel": "Wed Jan 27",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-01-28",
+      "dayLabel": "Thu Jan 28",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-01-29",
+      "dayLabel": "Fri Jan 29",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-01-30",
+      "dayLabel": "Sat Jan 30",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-01-31",
+      "dayLabel": "Sun Jan 31",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-01",
+      "dayLabel": "Mon Feb 1",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-02",
+      "dayLabel": "Tue Feb 2",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-03",
+      "dayLabel": "Wed Feb 3",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-04",
+      "dayLabel": "Thu Feb 4",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-05",
+      "dayLabel": "Fri Feb 5",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-06",
+      "dayLabel": "Sat Feb 6",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-07",
+      "dayLabel": "Sun Feb 7",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-08",
+      "dayLabel": "Mon Feb 8",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-09",
+      "dayLabel": "Tue Feb 9",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-10",
+      "dayLabel": "Wed Feb 10",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-11",
+      "dayLabel": "Thu Feb 11",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-12",
+      "dayLabel": "Fri Feb 12",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-13",
+      "dayLabel": "Sat Feb 13",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-14",
+      "dayLabel": "Sun Feb 14",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-15",
+      "dayLabel": "Mon Feb 15",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-16",
+      "dayLabel": "Tue Feb 16",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-17",
+      "dayLabel": "Wed Feb 17",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-18",
+      "dayLabel": "Thu Feb 18",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-19",
+      "dayLabel": "Fri Feb 19",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-20",
+      "dayLabel": "Sat Feb 20",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-21",
+      "dayLabel": "Sun Feb 21",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-22",
+      "dayLabel": "Mon Feb 22",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-23",
+      "dayLabel": "Tue Feb 23",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-24",
+      "dayLabel": "Wed Feb 24",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-25",
+      "dayLabel": "Thu Feb 25",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-26",
+      "dayLabel": "Fri Feb 26",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-27",
+      "dayLabel": "Sat Feb 27",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-02-28",
+      "dayLabel": "Sun Feb 28",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-01",
+      "dayLabel": "Mon Mar 1",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-02",
+      "dayLabel": "Tue Mar 2",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-03",
+      "dayLabel": "Wed Mar 3",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-04",
+      "dayLabel": "Thu Mar 4",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-05",
+      "dayLabel": "Fri Mar 5",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-06",
+      "dayLabel": "Sat Mar 6",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-07",
+      "dayLabel": "Sun Mar 7",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-08",
+      "dayLabel": "Mon Mar 8",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-09",
+      "dayLabel": "Tue Mar 9",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-10",
+      "dayLabel": "Wed Mar 10",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-11",
+      "dayLabel": "Thu Mar 11",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-12",
+      "dayLabel": "Fri Mar 12",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-13",
+      "dayLabel": "Sat Mar 13",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-14",
+      "dayLabel": "Sun Mar 14",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-15",
+      "dayLabel": "Mon Mar 15",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-16",
+      "dayLabel": "Tue Mar 16",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-17",
+      "dayLabel": "Wed Mar 17",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-18",
+      "dayLabel": "Thu Mar 18",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-19",
+      "dayLabel": "Fri Mar 19",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-20",
+      "dayLabel": "Sat Mar 20",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-21",
+      "dayLabel": "Sun Mar 21",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-22",
+      "dayLabel": "Mon Mar 22",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-23",
+      "dayLabel": "Tue Mar 23",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-24",
+      "dayLabel": "Wed Mar 24",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-25",
+      "dayLabel": "Thu Mar 25",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Cleveland Guardians vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-26",
+      "dayLabel": "Fri Mar 26",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-03-27",
+      "dayLabel": "Sat Mar 27",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Cleveland Guardians vs. Cubs",
+          "time": "6:15 PM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-28",
+      "dayLabel": "Sun Mar 28",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Cleveland Guardians vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-29",
+      "dayLabel": "Mon Mar 29",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "St. Louis Cardinals vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-30",
+      "dayLabel": "Tue Mar 30",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "St. Louis Cardinals vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-31",
+      "dayLabel": "Wed Mar 31",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "St. Louis Cardinals vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-01",
+      "dayLabel": "Thu Apr 1",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-02",
+      "dayLabel": "Fri Apr 2",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-03",
+      "dayLabel": "Sat Apr 3",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-04",
+      "dayLabel": "Sun Apr 4",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-05",
+      "dayLabel": "Mon Apr 5",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-06",
+      "dayLabel": "Tue Apr 6",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-07",
+      "dayLabel": "Wed Apr 7",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-08",
+      "dayLabel": "Thu Apr 8",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-09",
+      "dayLabel": "Fri Apr 9",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Texas Rangers vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-10",
+      "dayLabel": "Sat Apr 10",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Texas Rangers vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-11",
+      "dayLabel": "Sun Apr 11",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Texas Rangers vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-12",
+      "dayLabel": "Mon Apr 12",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-13",
+      "dayLabel": "Tue Apr 13",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Philadelphia Phillies vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-14",
+      "dayLabel": "Wed Apr 14",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Philadelphia Phillies vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-15",
+      "dayLabel": "Thu Apr 15",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Philadelphia Phillies vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-16",
+      "dayLabel": "Fri Apr 16",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-17",
+      "dayLabel": "Sat Apr 17",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-18",
+      "dayLabel": "Sun Apr 18",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-19",
+      "dayLabel": "Mon Apr 19",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-20",
+      "dayLabel": "Tue Apr 20",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-21",
+      "dayLabel": "Wed Apr 21",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-22",
+      "dayLabel": "Thu Apr 22",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-23",
+      "dayLabel": "Fri Apr 23",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Pittsburgh Pirates vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-24",
+      "dayLabel": "Sat Apr 24",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Pittsburgh Pirates vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-25",
+      "dayLabel": "Sun Apr 25",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Pittsburgh Pirates vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-26",
+      "dayLabel": "Mon Apr 26",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Milwaukee Brewers vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-27",
+      "dayLabel": "Tue Apr 27",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Milwaukee Brewers vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-28",
+      "dayLabel": "Wed Apr 28",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Milwaukee Brewers vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-29",
+      "dayLabel": "Thu Apr 29",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-04-30",
+      "dayLabel": "Fri Apr 30",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-01",
+      "dayLabel": "Sat May 1",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-02",
+      "dayLabel": "Sun May 2",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-03",
+      "dayLabel": "Mon May 3",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-04",
+      "dayLabel": "Tue May 4",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-05",
+      "dayLabel": "Wed May 5",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-06",
+      "dayLabel": "Thu May 6",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-07",
+      "dayLabel": "Fri May 7",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Seattle Mariners vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-08",
+      "dayLabel": "Sat May 8",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Seattle Mariners vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-09",
+      "dayLabel": "Sun May 9",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Seattle Mariners vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-10",
+      "dayLabel": "Mon May 10",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-11",
+      "dayLabel": "Tue May 11",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Miami Marlins vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-12",
+      "dayLabel": "Wed May 12",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Miami Marlins vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-13",
+      "dayLabel": "Thu May 13",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Miami Marlins vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-14",
+      "dayLabel": "Fri May 14",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-15",
+      "dayLabel": "Sat May 15",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-16",
+      "dayLabel": "Sun May 16",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-17",
+      "dayLabel": "Mon May 17",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-18",
+      "dayLabel": "Tue May 18",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-19",
+      "dayLabel": "Wed May 19",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-20",
+      "dayLabel": "Thu May 20",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-21",
+      "dayLabel": "Fri May 21",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Washington Nationals vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-22",
+      "dayLabel": "Sat May 22",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Washington Nationals vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-23",
+      "dayLabel": "Sun May 23",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Washington Nationals vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-24",
+      "dayLabel": "Mon May 24",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-25",
+      "dayLabel": "Tue May 25",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Kansas City Royals vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-26",
+      "dayLabel": "Wed May 26",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Kansas City Royals vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-27",
+      "dayLabel": "Thu May 27",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Kansas City Royals vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-28",
+      "dayLabel": "Fri May 28",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-29",
+      "dayLabel": "Sat May 29",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-30",
+      "dayLabel": "Sun May 30",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-05-31",
+      "dayLabel": "Mon May 31",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-01",
+      "dayLabel": "Tue Jun 1",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-02",
+      "dayLabel": "Wed Jun 2",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-03",
+      "dayLabel": "Thu Jun 3",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Los Angeles Dodgers vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-04",
+      "dayLabel": "Fri Jun 4",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Los Angeles Dodgers vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-05",
+      "dayLabel": "Sat Jun 5",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Los Angeles Dodgers vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-06",
+      "dayLabel": "Sun Jun 6",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Los Angeles Dodgers vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-07",
+      "dayLabel": "Mon Jun 7",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-08",
+      "dayLabel": "Tue Jun 8",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-09",
+      "dayLabel": "Wed Jun 9",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-10",
+      "dayLabel": "Thu Jun 10",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-11",
+      "dayLabel": "Fri Jun 11",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Colorado Rockies vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-12",
+      "dayLabel": "Sat Jun 12",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Colorado Rockies vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-13",
+      "dayLabel": "Sun Jun 13",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Colorado Rockies vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-14",
+      "dayLabel": "Mon Jun 14",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Cincinnati Reds vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-15",
+      "dayLabel": "Tue Jun 15",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Cincinnati Reds vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-16",
+      "dayLabel": "Wed Jun 16",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "Cincinnati Reds vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-17",
+      "dayLabel": "Thu Jun 17",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-18",
+      "dayLabel": "Fri Jun 18",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-19",
+      "dayLabel": "Sat Jun 19",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-20",
+      "dayLabel": "Sun Jun 20",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-21",
+      "dayLabel": "Mon Jun 21",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-22",
+      "dayLabel": "Tue Jun 22",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-23",
+      "dayLabel": "Wed Jun 23",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-24",
+      "dayLabel": "Thu Jun 24",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-25",
+      "dayLabel": "Fri Jun 25",
       "hasEvent": false,
       "lv2Active": false,
       "note": null,
