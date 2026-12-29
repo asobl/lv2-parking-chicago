@@ -215,10 +215,65 @@ def api_post(path, payload):
         return None
 
 
+def api_request(method, path):
+    """GET or DELETE against Resend. Returns parsed JSON, or None on any error."""
+    req = urllib.request.Request(
+        f'https://api.resend.com{path}',
+        headers={'Authorization': f'Bearer {RESEND_API_KEY}',
+                 'User-Agent': 'lv2park-monitor/1.0 (+https://lv2park.com)'},
+        method=method
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            body = resp.read()
+            return json.loads(body) if body else {}
+    except Exception as e:
+        print(f'[digest] {method} {path} failed: {e}')
+        return None
+
+
+# Second, independent duplicate guard. The marker file above depends on a git
+# commit succeeding. In Aug-Sep 2026 that commit silently failed, and on
+# Sep 21 one subscriber received ten copies of the digest. This guard asks
+# Resend itself whether a digest already went to this audience recently, so it
+# holds even if the repo state is wrong.
+DUPLICATE_WINDOW_DAYS = 5
+
+
+def _parse_ts(value):
+    try:
+        return datetime.strptime(str(value)[:19].replace('T', ' '), '%Y-%m-%d %H:%M:%S')
+    except Exception:
+        return None
+
+
+def recently_sent(now=None):
+    """
+    True  = a non-draft broadcast to this audience exists inside the window.
+    False = none found.
+    None  = could not check. The caller must NOT send in that case.
+    """
+    now = now or datetime.utcnow()
+    data = api_request('GET', '/broadcasts?limit=100')
+    if data is None or 'data' not in data:
+        return None
+    for b in data['data']:
+        if RESEND_AUDIENCE_ID not in (b.get('audience_id'), b.get('segment_id')):
+            continue
+        if b.get('status') == 'draft':
+            continue
+        when = _parse_ts(b.get('sent_at') or b.get('scheduled_at') or b.get('created_at'))
+        if when is None:
+            return None
+        if abs((now - when).total_seconds()) < DUPLICATE_WINDOW_DAYS * 86400:
+            return True
+    return False
+
+
 def get_subscriber_count():
     """Returns subscriber count from Resend, or None on error."""
     req = urllib.request.Request(
-        f'https://api.resend.com/contacts?segment_id={RESEND_AUDIENCE_ID}',
+        f'https://api.resend.com/audiences/{RESEND_AUDIENCE_ID}/contacts?limit=100',
         headers={'Authorization': f'Bearer {RESEND_API_KEY}',
                  'User-Agent': 'lv2park-monitor/1.0 (+https://lv2park.com)'}
     )
@@ -266,12 +321,28 @@ def main():
         print('[digest] Digest already sent today — skipping duplicate broadcast.')
         sys.exit(0)
 
+    sent = recently_sent()
+    if sent is None:
+        print('[digest] Could not confirm with Resend that no digest went out recently. Not sending.')
+        sys.exit(0)
+    if sent:
+        print(f'[digest] Resend already has a digest to this audience in the last {DUPLICATE_WINDOW_DAYS} days. Not sending.')
+        mark_sent_today()
+        sys.exit(0)
+
     # Check subscriber count before sending digest
     count = get_subscriber_count()
-    if count is not None:
-        print(f'[digest] Subscriber count: {count}')
-        if count >= SUBSCRIBER_WARN_AT:
-            send_subscriber_warning(count)
+    if count is None:
+        print('[digest] Could not read the subscriber list. Not sending.')
+        sys.exit(0)
+    print(f'[digest] Subscriber count: {count}')
+    if count == 0:
+        # An empty audience makes the send call fail and leaves a draft behind.
+        print('[digest] No subscribers. Nothing to send.')
+        mark_sent_today()
+        sys.exit(0)
+    if count >= SUBSCRIBER_WARN_AT:
+        send_subscriber_warning(count)
 
     print('[digest] Loading week data...')
     data = load_week()
@@ -300,7 +371,10 @@ def main():
     print('[digest] Result:', result)
     if result is not None:
         mark_sent_today()
-        print(f'[digest] Marked {SENT_MARKER} — no more sends today.')
+        print(f'[digest] Marked {SENT_MARKER}. No more sends today.')
+    else:
+        print('[digest] Send failed. Removing the unsent draft so they do not pile up.')
+        api_request('DELETE', f'/broadcasts/{bid}')
     print('[digest] Done.')
 
 
