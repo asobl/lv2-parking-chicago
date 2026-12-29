@@ -95,128 +95,19 @@
       'Game Day':   '#9a7f00',
     };
 
-    const posts = [
-      {
-        slug: 'lv2-data-analysis.html',
-        title: 'We analyzed 9,400+ LV2 parking tickets near Wrigley. Here\'s what we found.',
-        excerpt: 'By 5:05 PM on a game day, enforcement officers are writing 60–70 tickets per minute. Here\'s the full breakdown by street, time, and event type.',
-        label: 'FOIA Data',
-        publish_date: '2026-04-10'
-      },
-      {
-        slug: 'what-is-lv2.html',
-        title: 'What is LV2? The Chicago parking zone that tows your car in minutes.',
-        excerpt: 'LV2 changed in 2023. It now applies to all Cubs games, not just night games. Here\'s exactly what the zone covers, what it costs, and how to get a permit.',
-        label: 'Explainer',
-        publish_date: '2026-04-10'
-      },
-      {
-        slug: 'chicago-city-sticker-faq.html',
-        title: 'Chicago City Sticker FAQ: What Every Driver in the City Needs to Know',
-        excerpt: 'Every Chicago resident who owns a vehicle must buy a city sticker from the City Clerk. It\'s also the first step before getting a resident parking permit like LV2.',
-        label: 'Rules',
-        publish_date: '2026-04-23'
-      },
-      {
-        slug: 'lv2-resident-permit-apply-online.html',
-        title: 'You Can Apply for Your LV2 Permit Online and Get It Mailed to You',
-        excerpt: 'If your address is in the 47th Ward portion of the LV2 zone, Mat Martin\'s office has an online form. Apply, and the permit arrives in the mail.',
-        label: 'Permits',
-        publish_date: '2026-04-30'
-      },
-      {
-        slug: 'lv2-cubs-game-guest-pass.html',
-        title: 'LV2 Guest Pass for Cubs Games: How to Get One for Your Visitors',
-        excerpt: 'Your resident permit only covers your vehicle. Game-day guest passes for visitors come from your ward alderman\'s office, not the City Clerk.',
-        label: 'Permits',
-        publish_date: '2026-05-07'
-      },
-      {
-        slug: 'contest-chicago-parking-ticket.html',
-        title: 'How to Contest a Chicago Parking Ticket (Including LV2 Tickets)',
-        excerpt: 'You can fight a Chicago parking ticket online, by mail, or in person. LV2 tickets have specific defenses worth knowing before you pay.',
-        label: 'Rules',
-        publish_date: '2026-05-14'
-      },
-      {
-        slug: 'wrigley-field-concert-parking.html',
-        title: 'Wrigley Field Concert Parking: How It Differs from Cubs Games',
-        excerpt: 'LV2 still activates for concerts. No shuttle, different lot pricing, later crowds. Here\'s what changes and what stays the same.',
-        label: 'Game Day',
-        publish_date: '2026-05-21'
-      },
-      {
-        slug: 'red-line-vs-driving-wrigley.html',
-        title: 'Red Line vs. Driving to Wrigley Field: An Honest Comparison',
-        excerpt: 'The right answer depends on where you\'re coming from and how many people are in your group. Here\'s the actual math on cost, time, and stress.',
-        label: 'Game Day',
-        publish_date: '2026-05-28'
-      },
-      {
-        slug: 'lv2-enforcement-peak-times.html',
-        title: 'When Officers Hit LV2 Streets: What 9,434 Tickets Actually Show',
-        excerpt: 'Sheffield and Kenmore get hit within the first 60 seconds of the 5 PM window. Here\'s the full breakdown of when and where enforcement is heaviest.',
-        label: 'Data',
-        publish_date: '2026-06-04'
-      },
-      {
-        slug: 'chicago-permit-parking-explained.html',
-        title: 'Chicago Permit Parking Explained: How Zones Work and How to Apply',
-        excerpt: 'Chicago has over 100 residential permit zones. Here\'s how they work, how to find yours, and how to apply — using LV2 and Zone 383 as examples.',
-        label: 'Rules',
-        publish_date: '2026-06-11'
-      },
-      {
-        slug: 'lv2-history.html',
-        title: 'The History of LV2 Parking Near Wrigley Field',
-        excerpt: 'From a night-game-only program in the 2000s to all home games and postseason in 2023. The full timeline with sources from official city documents.',
-        label: 'History',
-        publish_date: '2026-06-18'
-      },
-      {
-        slug: 'chicago-parking-signs-guide.html',
-        title: 'Chicago Parking Signs Explained: Every Type, What It Means, and What It Costs to Ignore',
-        excerpt: 'Permit zones, street cleaning, snow bans, loading zones, pay boxes. Every Chicago parking sign type with plain-English explanations and the ordinance behind each.',
-        label: 'Rules',
-        publish_date: '2026-06-25'
-      },
-      {
-        slug: 'chicago-street-sweeping-by-ward.html',
-        title: 'Chicago Street Sweeping Near Wrigley: Schedules by Ward and How the Signs Work',
-        excerpt: 'Sweeping season runs April–November, overlapping with Cubs season. Some days you\'re moving for both LV2 and street sweeping. Here\'s how to find your ward\'s schedule.',
-        label: 'Rules',
-        publish_date: '2026-07-02'
-      },
-      {
-        slug: 'how-we-track-lv2-enforcement.html',
-        title: 'How We Know LV2 Is Being Enforced Right Now',
-        excerpt: 'The live ticket counter on the homepage isn\'t an estimate. It\'s a count of actual LV2 violations confirmed in the zone today. Here\'s exactly how the scanner works.',
-        label: 'Data',
-        publish_date: '2026-07-09'
-      }
-    ];
-
-    function renderPosts() {
-      const today = new Date();
-      today.setHours(0, 0, 0, 0);
+    // Posts come from /blog/posts.json, which the daily update job rebuilds from
+    // blog/schedule.json (published date reached AND the HTML file exists).
+    function renderPosts(posts) {
       const grid = document.getElementById('blog-grid');
       const noPosts = document.getElementById('no-posts');
 
-      // Check for preview mode (show all when ?preview=all in URL)
-      const preview = new URLSearchParams(window.location.search).get('preview') === 'all';
-
-      const visible = posts.filter(p => {
-        const pub = new Date(p.publish_date);
-        return preview || pub <= today;
-      });
-
-      if (visible.length === 0) {
+      if (!posts || posts.length === 0) {
         noPosts.style.display = '';
         return;
       }
 
-      visible.forEach((p, i) => {
-        const accent = accentMap[p.label] || '#7B2FBE';
+      posts.forEach(p => {
+        const accent = p.accent || accentMap[p.label] || '#7B2FBE';
         const card = document.createElement('a');
         card.className = 'blog-card';
         card.href = '/blog/' + p.slug;
@@ -238,7 +129,10 @@
       return d.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
     }
 
-    renderPosts();
+    fetch('/blog/posts.json?v=' + Date.now())
+      .then(r => r.ok ? r.json() : [])
+      .then(renderPosts)
+      .catch(() => renderPosts([]));
   </script>
 
 <script src="/game-banner.js"></script>

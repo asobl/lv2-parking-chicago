@@ -472,6 +472,37 @@ BLOG_POSTS = [
     {'slug': 'chicago-speed-cameras-history.html',     'publish_date': '2026-12-10'},
 ]
 
+# ── Published blog posts (single source of truth: blog/schedule.json) ─────────
+#
+# BLOG_POSTS above is kept only as a fallback. The sitemap and the blog index
+# both read blog/schedule.json through this function, so a new post needs
+# exactly one edit: its entry in schedule.json plus the HTML file.
+
+def load_published_posts(schedule_path='blog/schedule.json', blog_dir='blog'):
+    """Posts whose publish_date has arrived AND whose HTML file exists."""
+    today_str = date.today().isoformat()
+    try:
+        with open(schedule_path) as f:
+            schedule = json.load(f)
+    except Exception as e:
+        print(f'[sitemap] Could not read {schedule_path} ({e}); using BLOG_POSTS fallback')
+        schedule = BLOG_POSTS
+    posts = [
+        p for p in schedule
+        if p['publish_date'] <= today_str and os.path.exists(os.path.join(blog_dir, p['slug']))
+    ]
+    return sorted(posts, key=lambda p: p['publish_date'], reverse=True)
+
+
+def write_blog_posts_json(out_path='blog/posts.json'):
+    """The list blog/index.html renders. Newest first."""
+    posts = load_published_posts()
+    with open(out_path, 'w') as f:
+        json.dump(posts, f, indent=1, ensure_ascii=False)
+        f.write('\n')
+    print(f'[blog] posts.json written: {len(posts)} published posts')
+
+
 # ── Sitemap generator ─────────────────────────────────────────────────────────
 
 def generate_sitemap(out_path='sitemap.xml', recaps_dir='game-recaps'):
@@ -500,8 +531,7 @@ def generate_sitemap(out_path='sitemap.xml', recaps_dir='game-recaps'):
     # Blog posts: only include those whose publish_date <= today
     blog_urls = [
         {'loc': f'/blog/{p["slug"]}', 'changefreq': 'monthly', 'priority': '0.8', 'lastmod': p['publish_date']}
-        for p in BLOG_POSTS
-        if p['publish_date'] <= today_str
+        for p in load_published_posts()
     ]
 
     # Game recaps: scan the directory for all .html files
@@ -568,7 +598,13 @@ def main():
     parser.add_argument('--season', type=int, help='Generate all recaps for a season (completed games only)')
     parser.add_argument('--date',   type=str, help='Generate recap for a single date (YYYY-MM-DD)')
     parser.add_argument('--preview',action='store_true', help='Generate one page and open in browser')
+    parser.add_argument('--sitemap',action='store_true', help='Only rebuild sitemap.xml and blog/posts.json')
     args = parser.parse_args()
+
+    if args.sitemap:
+        generate_sitemap()
+        write_blog_posts_json()
+        return
 
     foia_streets = load_foia_street_totals()
     print(f'[recaps] Loaded {len(foia_streets)} streets from FOIA data')

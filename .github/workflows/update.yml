@@ -108,12 +108,18 @@ jobs:
               print('yes' if day and day.get('hasEvent') else 'no')
           except: print('no')
           ")
-          if [ "\$HAD_GAME" = "yes" ] && [ "\$HOUR" -lt "14" ]; then
+          # These were written as \$VAR, which made bash compare the literal
+          # text and never run. No recap was generated after April 2026.
+          if [ "$HAD_GAME" = "yes" ] && [ "$HOUR" -lt "14" ]; then
             echo "Morning after game day -- generating recap"
-            python scripts/generate_recaps.py --date \$YESTERDAY
+            python scripts/generate_recaps.py --date "$YESTERDAY"
           else
             echo "No recap needed"
           fi
+
+      - name: Refresh sitemap + blog index
+        working-directory: product/web
+        run: python scripts/generate_recaps.py --sitemap
 
       - name: Commit updated data + recaps
         id: commit
@@ -123,7 +129,7 @@ jobs:
           # Stage each path on its own, and only if it exists. A single missing
           # path makes `git add a b c` fail and stage NOTHING, which froze the
           # site on 2026-07-27 data for five months while every run showed green.
-          for p in product/web/data/today.json product/web/data/week.json product/web/data/health.json product/web/data/last_digest_sent.txt product/web/data/last_traffic_sent.txt product/web/game-recaps/ product/web/sitemap.xml product/web/index.html; do
+          for p in product/web/data/today.json product/web/data/week.json product/web/data/health.json product/web/data/last_digest_sent.txt product/web/data/last_traffic_sent.txt product/web/game-recaps/ product/web/sitemap.xml product/web/blog/posts.json product/web/index.html; do
             if [ -e "$p" ]; then
               git add "$p"
             else
