@@ -694,7 +694,15 @@
       }
     }
 
+    // One person often triggers two checks for one address: they pick a
+    // suggestion (logged), then press Check Address (logged again). Skip a
+    // repeat of the same address and result inside 60 seconds.
+    let lastLogged = { key: '', at: 0 };
     function logSearch(address, result, lat, lon, resultFound) {
+      const key = String(address).trim().toLowerCase() + '|' + result;
+      const now = Date.now();
+      if (key === lastLogged.key && now - lastLogged.at < 60000) return;
+      lastLogged = { key, at: now };
       lv2Track('/log-search', {
         address, result,
         lat: lat !== null ? lat : '',
