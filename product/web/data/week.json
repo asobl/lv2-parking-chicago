@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-30T02:53:50.150229+00:00",
+  "updated": "2026-12-30T07:48:00.271165+00:00",
   "source": "mlb",
   "days": [
-    {
-      "date": "2026-12-29",
-      "dayLabel": "Tue Dec 29",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
     {
       "date": "2026-12-30",
       "dayLabel": "Wed Dec 30",
@@ -1677,6 +1669,14 @@
     {
       "date": "2027-06-26",
       "dayLabel": "Sat Jun 26",
+      "hasEvent": false,
+      "lv2Active": false,
+      "note": null,
+      "events": []
+    },
+    {
+      "date": "2027-06-27",
+      "dayLabel": "Sun Jun 27",
       "hasEvent": false,
       "lv2Active": false,
       "note": null,
