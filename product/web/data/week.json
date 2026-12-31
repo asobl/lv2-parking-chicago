@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-31T02:53:56.874456+00:00",
+  "updated": "2026-12-31T07:51:34.515658+00:00",
   "source": "mlb",
   "days": [
-    {
-      "date": "2026-12-30",
-      "dayLabel": "Wed Dec 30",
-      "hasEvent": false,
-      "lv2Active": false,
-      "note": null,
-      "events": []
-    },
     {
       "date": "2026-12-31",
       "dayLabel": "Thu Dec 31",
@@ -1681,6 +1673,20 @@
       "lv2Active": false,
       "note": null,
       "events": []
+    },
+    {
+      "date": "2027-06-28",
+      "dayLabel": "Mon Jun 28",
+      "hasEvent": true,
+      "lv2Active": true,
+      "note": null,
+      "events": [
+        {
+          "name": "San Diego Padres vs. Cubs",
+          "time": "3:33 AM",
+          "type": "game"
+        }
+      ]
     }
   ]
 }
